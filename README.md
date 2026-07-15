@@ -259,7 +259,11 @@ A step-by-step tutorial on hosting the FastAPI backend on Render, setting up the
 ---
 
 ## 👥 Authors
-- **Kamakshi** (https://github.com/Kamakshi30056)
+- **Salumuri Hanumath Kamakshi** (https://github.com/Kamakshi30056)
+- **Shaik Umera** (https://github.com/Umera23)
+- **Shaik Afrina** (afrina169 https://share.google/plwtoLKaM2HvL49t4)
+- **Lakshmi Sahithi Gubbala**
+- **Abhijit Murari Kandada**
 
 ---
 
