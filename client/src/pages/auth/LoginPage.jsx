@@ -55,6 +55,7 @@ const LoginPage = () => {
       navigate('/dashboard');
     } catch (err) {
       const message =
+        err?.response?.data?.detail ||
         err?.response?.data?.message ||
         err?.response?.data?.error ||
         err?.message ||

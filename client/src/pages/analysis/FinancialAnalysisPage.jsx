@@ -81,6 +81,7 @@ const FinancialAnalysisPage = () => {
         setData(response.data);
       } catch (err) {
         const message =
+          err.response?.data?.detail ||
           err.response?.data?.message || 'Failed to load financial analysis';
         setError(message);
         toast.error(message);
