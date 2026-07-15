@@ -1,9 +1,7 @@
 import { motion } from 'framer-motion';
 import { Inbox } from 'lucide-react';
 
-export default function EmptyState({ icon, title, description, actionLabel, onAction }) {
-  const IconElement = icon || <Inbox size={56} />;
-
+export default function EmptyState({ icon: Icon, title, description, actionLabel, onAction }) {
   return (
     <motion.div
       initial={{ opacity: 0, y: 16 }}
@@ -12,7 +10,15 @@ export default function EmptyState({ icon, title, description, actionLabel, onAc
       className="flex flex-col items-center justify-center py-16 px-6 text-center"
     >
       <div className="text-slate-500 dark:text-slate-500 text-slate-400 mb-4">
-        {typeof icon === 'object' ? icon : IconElement}
+        {Icon ? (
+          typeof Icon === 'function' || (typeof Icon === 'object' && Icon.$$typeof) ? (
+            <Icon size={56} />
+          ) : (
+            Icon
+          )
+        ) : (
+          <Inbox size={56} />
+        )}
       </div>
 
       <h3 className="text-xl font-semibold text-white dark:text-white text-slate-900 mb-2">

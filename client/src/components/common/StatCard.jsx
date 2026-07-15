@@ -24,7 +24,7 @@ const colorMap = {
   },
 };
 
-export default function StatCard({ title, value, subtitle, icon, trend, color = 'primary' }) {
+export default function StatCard({ title, value, subtitle, icon: Icon, trend, color = 'primary' }) {
   const palette = colorMap[color] || colorMap.primary;
 
   return (
@@ -47,7 +47,13 @@ export default function StatCard({ title, value, subtitle, icon, trend, color = 
         <div
           className={`flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-to-br ${palette.gradient} flex items-center justify-center ${palette.icon}`}
         >
-          {icon}
+          {Icon && (
+            typeof Icon === 'function' || (typeof Icon === 'object' && Icon.$$typeof) ? (
+              <Icon size={24} className="flex-shrink-0" />
+            ) : (
+              Icon
+            )
+          )}
         </div>
 
         {/* Content */}
