@@ -2,8 +2,8 @@ services:
   - type: web
     name: finrecovery-api
     runtime: python
-    buildCommand: pip install -r requirements.txt
-    startCommand: uvicorn main:app --host 0.0.0.0 --port $PORT
+    buildCommand: pip install -r app/requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
     envVars:
       - key: GEMINI_API_KEY
         sync: false
@@ -13,4 +13,4 @@ services:
         value: sqlite:///./debtrelief.db
       - key: PYTHON_VERSION
         value: "3.11"
-    rootDir: server
+    rootDir: .

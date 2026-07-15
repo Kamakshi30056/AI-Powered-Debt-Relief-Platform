@@ -19,9 +19,9 @@ This document provides step-by-step instructions for deploying the AI-Powered De
 3. Configure the following service settings:
    - **Name**: `finrecovery-api`
    - **Runtime**: `Python`
-   - **Build Command**: `pip install -r requirements.txt`
-   - **Start Command**: `uvicorn main:app --host 0.0.0.0 --port $PORT`
-   - **Root Directory**: `server`
+   - **Build Command**: `pip install -r app/requirements.txt`
+   - **Start Command**: `uvicorn app.main:app --host 0.0.0.0 --port $PORT`
+   - **Root Directory**: `.`
 4. Expand the **Advanced** section to add the following **Environment Variables**:
    - `GEMINI_API_KEY`: *(Optional)* Your default system Gemini key.
    - `JWT_SECRET`: A long secure random string.

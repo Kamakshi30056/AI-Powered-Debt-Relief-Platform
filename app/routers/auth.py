@@ -6,13 +6,13 @@ import logging
 from fastapi import APIRouter, Depends, HTTPException, status
 from sqlalchemy.orm import Session
 
-from database import get_db
-from models import User
-from schemas import (
+from app.database import get_db
+from app.models import User
+from app.schemas import (
     UserCreate, UserLogin, UserResponse, UserUpdate,
     ChangePassword, Token,
 )
-from auth import hash_password, verify_password, create_access_token, get_current_user
+from app.auth import hash_password, verify_password, create_access_token, get_current_user
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/auth", tags=["Authentication"])

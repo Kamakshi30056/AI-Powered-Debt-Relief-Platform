@@ -14,9 +14,9 @@ from jose import JWTError, jwt
 from passlib.context import CryptContext
 from sqlalchemy.orm import Session
 
-from database import get_db
-from models import User
-from schemas import TokenData
+from app.database import get_db
+from app.models import User
+from app.schemas import TokenData
 
 logger = logging.getLogger(__name__)
 

@@ -8,7 +8,7 @@ from sqlalchemy import (
     Column, Integer, String, Float, Text, DateTime, ForeignKey
 )
 from sqlalchemy.orm import relationship
-from database import Base
+from app.database import Base
 
 
 def _utcnow():

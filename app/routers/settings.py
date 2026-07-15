@@ -6,10 +6,10 @@ import logging
 from fastapi import APIRouter, Depends, status
 from sqlalchemy.orm import Session
 
-from database import get_db
-from models import User
-from schemas import SettingsResponse, ThemeUpdate, APIKeyUpdate
-from auth import get_current_user
+from app.database import get_db
+from app.models import User
+from app.schemas import SettingsResponse, ThemeUpdate, APIKeyUpdate
+from app.auth import get_current_user
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/settings", tags=["Settings"])

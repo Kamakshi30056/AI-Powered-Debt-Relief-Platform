@@ -37,6 +37,6 @@ def get_db():
 
 def init_db():
     """Create all database tables. Called on application startup."""
-    from models import Base as ModelBase  # noqa: F811
+    from app.models import Base as ModelBase  # noqa: F811
     ModelBase.metadata.create_all(bind=engine)
     logger.info("Database tables created successfully")

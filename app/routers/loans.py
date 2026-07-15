@@ -8,10 +8,10 @@ from fastapi import APIRouter, Depends, HTTPException, Query, status
 from sqlalchemy.orm import Session
 from sqlalchemy import func
 
-from database import get_db
-from models import User, Loan
-from schemas import LoanCreate, LoanUpdate, LoanResponse, LoanSummary
-from auth import get_current_user
+from app.database import get_db
+from app.models import User, Loan
+from app.schemas import LoanCreate, LoanUpdate, LoanResponse, LoanSummary
+from app.auth import get_current_user
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/loans", tags=["Loans"])

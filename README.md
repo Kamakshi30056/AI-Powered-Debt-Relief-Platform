@@ -144,7 +144,7 @@ AI-Powered-Debt-Relief-Platform/
 │   ├── package.json
 │   ├── vite.config.js
 │   └── vercel.json
-├── server/
+├── app/
 │   ├── routers/
 │   │   ├── auth.py
 │   │   ├── loans.py
@@ -176,9 +176,9 @@ AI-Powered-Debt-Relief-Platform/
 - **Python** (v3.10+)
 
 ### Setup Backend Server
-1. Navigate to the server folder:
+1. Navigate to the root folder:
    ```bash
-   cd server
+   cd AI-Powered-Debt-Relief-Platform
    ```
 2. Create and activate a virtual environment:
    ```bash
@@ -190,16 +190,16 @@ AI-Powered-Debt-Relief-Platform/
    ```
 3. Install dependencies:
    ```bash
-   pip install -r requirements.txt
+   pip install -r app/requirements.txt
    ```
 4. Copy the environment variables example:
    ```bash
-   cp ../.env.example .env
+   cp .env.example .env
    ```
    Modify `.env` to include your `GEMINI_API_KEY` and a custom `JWT_SECRET`.
-5. Run the server:
+5. Run the server from the root directory:
    ```bash
-   uvicorn main:app --reload
+   uvicorn app.main:app --reload
    ```
    The API will be available at `http://localhost:8000`. Swaggers and interactive docs will load at `http://localhost:8000/docs`.
 

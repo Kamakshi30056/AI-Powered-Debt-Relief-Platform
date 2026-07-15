@@ -7,13 +7,13 @@ from typing import List
 from fastapi import APIRouter, Depends, Query, status
 from sqlalchemy.orm import Session
 
-from database import get_db
-from models import User, Loan, Analytics, AIHistory
-from schemas import (
+from app.database import get_db
+from app.models import User, Loan, Analytics, AIHistory
+from app.schemas import (
     FinancialSummary, AnalyticsResponse, DashboardResponse,
     LoanResponse, LoanSummary, AIHistoryResponse,
 )
-from auth import get_current_user
+from app.auth import get_current_user
 
 logger = logging.getLogger(__name__)
 router = APIRouter(prefix="/api/analytics", tags=["Analytics"])

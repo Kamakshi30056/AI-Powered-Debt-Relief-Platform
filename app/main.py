@@ -7,8 +7,8 @@ from dotenv import load_dotenv
 # Load env variables before other imports
 load_dotenv()
 
-from database import init_db
-from routers import auth, loans, analytics, ai, settings
+from app.database import init_db
+from app.routers import auth, loans, analytics, ai, settings
 
 # Configure logging
 logging.basicConfig(
